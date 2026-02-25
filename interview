@@ -1,0 +1,17 @@
+Understanding of LLMs & agents - How an agent is built on top of LLM API (e.g. OpenAI Responses API, Gemini), including basic concepts like tools/function calling.
+
+Practical AI tool usage - How you use AI tools (e.g. Cursor, Google Antigravity) in a structured way rather than blindly accepting suggestions.
+
+Problem-solving with AI - How you break down a problem, design a plan, and then implement it with the help of an LLM.
+
+Code debug ability - Your ability to review and fix generated code issues without AI help.
+
+
+
+What You May Be Asked to Do
+
+Explain how an agent is built.
+
+Build a simple agent from scratch. (Starting with clarifying questions & plan.md will be recommended)
+
+Discuss or review code
